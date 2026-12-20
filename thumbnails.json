@@ -1,7 +1,7 @@
 {
   "updatedAt": "2026-12-20",
-  "count": 14,
-  "notice": "Verified YouTube source records; public view counts are snapshots and are not CTR. Append verified video IDs; preserve existing entries.",
+  "count": 11,
+  "notice": "Verified YouTube video records. Public view counts are not CTR; omit them unless independently verified. Append only real video IDs with source links and preserve existing entries.",
   "videos": [
     {
       "id": "gJx4Ze-j348",
@@ -46,13 +46,6 @@
       "performance": "4.4M public views"
     },
     {
-      "id": "1qE7oa3f-VA",
-      "title": "New Urus SE v Purosangue v Cayenne Turbo v RSQ8 Perf: DRAG RACE",
-      "channel": "carwow",
-      "category": "Drag Races",
-      "performance": "3.4M public views"
-    },
-    {
       "id": "94ijZ68-hf8",
       "title": "Restoration Time-Lapse: MOPAR 440 V-8 Engine & Vintage Ford Race Car | Redline Rebuild",
       "channel": "Hagerty",
@@ -74,32 +67,18 @@
       "performance": "685K public views"
     },
     {
-      "id": "i5MTfCZp4zc",
-      "title": "Supercharging a rusty vintage Mopar Slant Six: engine restoration time-lapse | Redline Rebuild",
-      "channel": "Hagerty",
-      "category": "Restoration",
-      "performance": "759K public views"
+      "id": "aMYQwnxRtLo",
+      "title": "Ferrari F355 v Kia EV6: DRAG RACE",
+      "channel": "carwow",
+      "category": "Drag Races",
+      "source": "https://www.youtube.com/watch?v=aMYQwnxRtLo"
     },
     {
-      "id": "6S7T2ieiu54",
-      "title": "Three SISTERS Inherit 40 Amazing Barn Finds From FATHER | Barn Find Hunter",
+      "id": "f9YSOUnm3vE",
+      "title": "Shelby Rampage, Porsche 356 “Notchback”, Willys Pickup, and Mazda 323 | Barn Find Hunter",
       "channel": "Hagerty",
       "category": "Barn Finds",
-      "performance": "6.2M public views"
-    },
-    {
-      "id": "ocN3oOYoagM",
-      "title": "First Wash In 30 Years: ABANDONED Barn Find Buick Skylark Disaster Detail!",
-      "channel": "WD Detailing",
-      "category": "Detailing",
-      "performance": "4.5M public views"
-    },
-    {
-      "id": "qnBNGP3fg9g",
-      "title": "I Bought an Abandoned 80s Supercar - First Wash in 30 Years!",
-      "channel": "Hudson Auto Films",
-      "category": "Barn Finds",
-      "performance": "624K public views"
+      "source": "https://www.youtube.com/watch?v=f9YSOUnm3vE"
     }
   ]
 }
