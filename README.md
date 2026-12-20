@@ -6,3 +6,5 @@ Append verified YouTube video records to `videos` in `thumbnails.json`. Do not o
 GitHub Pages deployment is configured through `.github/workflows/pages.yml`.
 
 Pages deployment uses the workflow's automatic enablement option.
+
+Deployment trigger refreshed after Pages settings were enabled.
