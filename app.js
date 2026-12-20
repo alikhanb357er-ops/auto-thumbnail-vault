@@ -1,1 +1,68 @@
-const $=s=>document.querySelector(s);let videos=[],category='All',active=null;const yt=id=>`https://www.youtube.com/watch?v=${id}`,img=id=>`https://i.ytimg.com/vi/${id}/hqdefault.jpg`;function filters(){let cats=['All',...new Set(videos.map(v=>v.category))];$('#filters').innerHTML=cats.map(c=>`<button class="${c===category?'active':''}" data-cat="${c}">${c.toUpperCase()}</button>`).join('')}function render(){let q=$('#search').value.toLowerCase(),list=videos.filter(v=>(category==='All'||category===v.category)&&[v.title,v.channel,v.category].join(' ').toLowerCase().includes(q));$('#total').textContent=videos.length;$('#resultCount').textContent=list.length+' SHOWN';$('#empty').hidden=!!list.length;$('#grid').innerHTML=list.map(v=>`<article class="card"><img class="thumb" data-open="${v.id}" src="${img(v.id)}" alt="${v.title}" loading="lazy"><div class="cardbody"><span class="tag">${v.category}</span><h3>${v.title}</h3><div class="channel">${v.channel}</div><div class="cardfoot"><a href="${yt(v.id)}" target="_blank" rel="noopener">WATCH SOURCE ↗</a><span class="views">${v.performance||'VISUAL REFERENCE'}</span></div></div></article>`).join('')}function open(v){active=v;$('#large').src=img(v.id);$('#large').alt=v.title;$('#mcat').textContent=v.category;$('#mtitle').textContent=v.title;$('#mchannel').textContent=v.channel;$('#mperf').textContent=(v.performance||'')+' · Public views are not CTR';$('#watch').href=yt(v.id);$('#modal').hidden=false}function toast(s){$('#toast').textContent=s;$('#toast').classList.add('show');setTimeout(()=>$('#toast').classList.remove('show'),1600)}async function copy(s){try{await navigator.clipboard.writeText(s);toast('COPIED TO CLIPBOARD')}catch{toast('COPY NOT AVAILABLE IN THIS BROWSER')}}$('#filters').onclick=e=>{let b=e.target.closest('[data-cat]');if(!b)return;category=b.dataset.cat;filters();render()};$('#search').oninput=render;$('#grid').onclick=e=>{let im=e.target.closest('[data-open]');if(im){let v=videos.find(x=>x.id===im.dataset.open);if(v)open(v)}};document.querySelectorAll('[data-close]').forEach(x=>x.onclick=()=>$('#modal').hidden=true);document.onkeydown=e=>{if(e.key==='Escape')$('#modal').hidden=true};$('#copyImage').onclick=()=>copy(img(active.id));$('#copyVideo').onclick=()=>copy(yt(active.id));fetch('./thumbnails.json').then(r=>r.json()).then(d=>{videos=d.videos||[];filters();render()}).catch(()=>$('#grid').textContent='Could not load the collection. Refresh this page.');
+const $=s=>document.querySelector(s);
+let videos=[],category="All",active=null;
+const labels=["All","Cars — High Impact","Face + Scene","Crime & Investigation","World Power & Conflict"];
+const shortLabels={"Cars — High Impact":"CARS","Face + Scene":"FACE + SCENE","Crime & Investigation":"CRIME","World Power & Conflict":"WORLD CLASH"};
+const imageUrl=id=>`https://i.ytimg.com/vi/${id}/maxresdefault.jpg`;
+function imageMarkup(v,large=false){
+  const cls=large?"largeimage":"thumb";
+  return `<img class="${cls}" data-id="${v.id}" src="${imageUrl(v.id)}" alt="${v.title.replaceAll('"',"&quot;")}" loading="lazy" onerror="if(!this.dataset.fallback){this.dataset.fallback='1';this.src='https://i.ytimg.com/vi/${v.id}/hqdefault.jpg'}else{this.closest('.card')?.classList.add('image-unavailable')}">`;
+}
+function drawFilters(){
+  $("#filters").innerHTML=labels.map(c=>{
+    const n=c==="All"?videos.length:videos.filter(v=>v.category===c).length;
+    return `<button type="button" class="${c===category?"active":""}" data-cat="${c}"><span>${shortLabels[c]||c}</span><small>${n}</small></button>`;
+  }).join("");
+}
+function render(){
+  const q=$("#search").value.trim().toLowerCase();
+  const list=videos.filter(v=>(category==="All"||v.category===category)&&[v.title,v.channel,v.category,v.pattern].join(" ").toLowerCase().includes(q));
+  $("#total").textContent=videos.length;
+  $("#resultCount").textContent=`${list.length} / ${videos.length} SHOWN`;
+  $("#heading").textContent=category==="All"?"All visual styles":category;
+  $("#empty").hidden=list.length>0;
+  $("#grid").innerHTML=list.map(v=>`
+    <article class="card" data-id="${v.id}">
+      <button class="imagebutton" type="button" data-open="${v.id}" aria-label="Enlarge thumbnail: ${v.title.replaceAll('"',"&quot;")}">
+        ${imageMarkup(v)}
+        <span class="zoom">EXPAND <b>↗</b></span>
+      </button>
+      <div class="cardbody">
+        <div class="cardmeta"><span class="tag">${shortLabels[v.category]||v.category}</span><span class="index">${String(videos.indexOf(v)+1).padStart(3,"0")}</span></div>
+        <h3>${v.title}</h3>
+        <div class="cardfoot"><span class="channel">${v.channel}</span><span class="pattern">${v.pattern}</span></div>
+      </div>
+    </article>`).join("");
+}
+function openPreview(v){
+  active=v;
+  $("#large").src=imageUrl(v.id);
+  $("#large").onerror=()=>{ $("#large").onerror=null; $("#large").src=`https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`; };
+  $("#large").alt=v.title;
+  $("#mcat").textContent=shortLabels[v.category]||v.category;
+  $("#mtitle").textContent=v.title;
+  $("#mchannel").textContent=v.channel;
+  $("#mpattern").textContent=v.pattern;
+  $("#modal").hidden=false;
+  document.body.classList.add("modal-open");
+}
+function closePreview(){
+  $("#modal").hidden=true;
+  document.body.classList.remove("modal-open");
+}
+$("#filters").addEventListener("click",e=>{
+  const b=e.target.closest("[data-cat]"); if(!b)return;
+  category=b.dataset.cat; drawFilters(); render();
+});
+$("#search").addEventListener("input",render);
+$("#grid").addEventListener("click",e=>{
+  const b=e.target.closest("[data-open]"); if(!b)return;
+  const v=videos.find(x=>x.id===b.dataset.open); if(v)openPreview(v);
+});
+document.querySelectorAll("[data-close]").forEach(b=>b.addEventListener("click",closePreview));
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("#modal").hidden)closePreview();});
+fetch("./thumbnails.json").then(r=>{if(!r.ok)throw new Error("Dataset not found");return r.json();}).then(d=>{
+  videos=Array.isArray(d.videos)?d.videos:[];
+  drawFilters(); render();
+}).catch(()=>{
+  $("#grid").innerHTML='<div class="loaderror">The thumbnail library could not load. Refresh the page.</div>';
+});

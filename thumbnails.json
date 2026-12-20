@@ -1,326 +1,1413 @@
 {
   "updatedAt": "2026-12-20",
-  "count": 50,
-  "notice": "50 curated, real YouTube automotive video references. Public view counts are not CTR. Entries link to original videos and use YouTube-hosted thumbnails.",
+  "count": 200,
+  "notice": "A visual reference collection of real creator-video thumbnails. Public views and channel popularity are not CTR; private creator analytics are needed to confirm click-through performance.",
+  "categoryCounts": {
+    "Cars — High Impact": 86,
+    "Face + Scene": 69,
+    "Crime & Investigation": 30,
+    "World Power & Conflict": 15
+  },
   "videos": [
     {
       "id": "gJx4Ze-j348",
       "title": "Rusty to running: Chevy Stovebolt 6 engine rebuild time lapse",
       "channel": "Hagerty",
-      "category": "Restoration",
-      "performance": "52.5M public views"
+      "category": "Cars — High Impact",
+      "pattern": "Before → after rebuild"
     },
     {
       "id": "hRMAQj0yA44",
       "title": "Part 1: Greatest barn find collection known to man - Every Make & Model",
       "channel": "Hagerty",
-      "category": "Barn Finds",
-      "performance": "9.6M public views"
+      "category": "Cars — High Impact",
+      "pattern": "Rare-find reveal"
     },
     {
       "id": "yg3yHYQi02I",
       "title": "BMW M8 v Audi R8 v AMG GT 4dr v 911 vs Tesla Model X: DRAG RACE",
       "channel": "carwow",
-      "category": "Drag Races",
-      "performance": "11.4M public views"
+      "category": "Cars — High Impact",
+      "pattern": "Versus / showdown"
     },
     {
       "id": "OM8l6fuzg_c",
       "title": "How To Modify Your Car | The Ultimate Beginners Guide",
       "channel": "Mighty Car Mods",
-      "category": "Modifications",
-      "performance": "6.5M public views"
+      "category": "Cars — High Impact",
+      "pattern": "Automotive hook"
     },
     {
       "id": "ZV3nxc3lDuU",
       "title": "Grocery Store Full of Undiscovered Priceless All Original Cars | Barn Find Hunter",
       "channel": "Hagerty",
-      "category": "Barn Finds",
-      "performance": "2.5M public views"
+      "category": "Cars — High Impact",
+      "pattern": "Rare-find reveal"
     },
     {
       "id": "VtYL5O2ZeVA",
       "title": "Abandoned Supercar: MK4 Supra Turbo | First Wash in 15 Years! | Car Detailing Restoration",
       "channel": "WD Detailing",
-      "category": "Detailing",
-      "performance": "4.4M public views"
+      "category": "Cars — High Impact",
+      "pattern": "Before → after rebuild"
     },
     {
       "id": "94ijZ68-hf8",
       "title": "Restoration Time-Lapse: MOPAR 440 V-8 Engine & Vintage Ford Race Car | Redline Rebuild",
       "channel": "Hagerty",
-      "category": "Restoration",
-      "performance": "1.5M public views"
+      "category": "Cars — High Impact",
+      "pattern": "Versus / showdown"
     },
     {
       "id": "mLUTB5TwM4o",
       "title": "Bugatti Chiron v F1 Car: DRAG RACE",
       "channel": "carwow",
-      "category": "Drag Races",
-      "performance": "28.7M public views"
+      "category": "Cars — High Impact",
+      "pattern": "Versus / showdown"
     },
     {
       "id": "sxCr-vJ1Uhc",
       "title": "OUR NEW PROJECT CAR!",
       "channel": "Mighty Car Mods",
-      "category": "Project Cars",
-      "performance": "685K public views"
+      "category": "Cars — High Impact",
+      "pattern": "Automotive hook"
     },
     {
       "id": "aMYQwnxRtLo",
       "title": "Ferrari F355 v Kia EV6: DRAG RACE",
       "channel": "carwow",
-      "category": "Drag Races",
-      "source": "https://www.youtube.com/watch?v=aMYQwnxRtLo"
+      "category": "Cars — High Impact",
+      "pattern": "Versus / showdown"
     },
     {
       "id": "f9YSOUnm3vE",
       "title": "Shelby Rampage, Porsche 356 “Notchback”, Willys Pickup, and Mazda 323 | Barn Find Hunter",
       "channel": "Hagerty",
-      "category": "Barn Finds",
-      "source": "https://www.youtube.com/watch?v=f9YSOUnm3vE"
+      "category": "Cars — High Impact",
+      "pattern": "Rare-find reveal"
     },
     {
       "id": "sZ7Jlq9mQrY",
       "title": "Lamborghini Aventador vs Tesla Model X - DRAG & ROLLING RACE",
       "channel": "carwow",
-      "category": "Drag Races",
-      "performance": "22.2M public views"
+      "category": "Cars — High Impact",
+      "pattern": "Versus / showdown"
     },
     {
       "id": "qLvpLGFacjQ",
       "title": "Lamborghini Aventador S v Tesla Model S P100D - DRAG RACE, ROLLING RACE & BRAKE TEST",
       "channel": "carwow",
-      "category": "Drag Races",
-      "performance": "18.0M public views"
+      "category": "Cars — High Impact",
+      "pattern": "Versus / showdown"
     },
     {
       "id": "q545sJ_eIb4",
       "title": "The World's Biggest DRAG RACE",
       "channel": "carwow",
-      "category": "Drag Races",
-      "performance": "4.0M public views"
+      "category": "Cars — High Impact",
+      "pattern": "Versus / showdown"
     },
     {
       "id": "PCzCqqVGQYE",
       "title": "F1 Car vs World's FASTEST Hypercars: DRAG RACE",
       "channel": "carwow",
-      "category": "Drag Races",
-      "performance": "8.4M public views"
+      "category": "Cars — High Impact",
+      "pattern": "Versus / showdown"
     },
     {
       "id": "IxYg1IDrJUs",
       "title": "RS 3 v A45 AMG v Civic Type R v Golf R v Focus RS - DRAG & ROLLING RACE",
       "channel": "carwow",
-      "category": "Drag Races",
-      "performance": "15.8M public views"
+      "category": "Cars — High Impact",
+      "pattern": "Versus / showdown"
     },
     {
       "id": "OYCvbBijvQM",
       "title": "AMG GT C vs Audi R8 vs McLaren 570S vs BMW i8 - Roadsters ROOF, DRAG and ROLLING RACE!",
       "channel": "carwow",
-      "category": "Drag Races",
-      "performance": "15.7M public views"
+      "category": "Cars — High Impact",
+      "pattern": "Versus / showdown"
     },
     {
       "id": "QkfYX_4ZvNs",
       "title": "Ford Mustang v Chevy Camaro v Dodge Hellcat Redeye: DRAG RACE",
       "channel": "carwow",
-      "category": "Drag Races",
-      "performance": "14.4M public views"
+      "category": "Cars — High Impact",
+      "pattern": "Versus / showdown"
     },
     {
       "id": "W5saoYQIlh8",
       "title": "Chevy Small-Block V8 Engine Rebuild Time-Lapse | Redline Rebuild - S1E1",
       "channel": "Hagerty",
-      "category": "Restoration",
-      "performance": "10.1M public views"
+      "category": "Cars — High Impact",
+      "pattern": "Before → after rebuild"
     },
     {
       "id": "8IXiQPkRyOg",
       "title": "Building Cheap vs Expensive Mustangs – HiLow is Back!",
       "channel": "Donut",
-      "category": "Modifications"
+      "category": "Cars — High Impact",
+      "pattern": "Versus / showdown"
     },
     {
       "id": "L_AY8bH3vxY",
       "title": "Ford Flathead V8 Engine Rebuild Time-Lapse | Redline Rebuild - S1E2",
       "channel": "Hagerty",
-      "category": "Restoration"
+      "category": "Cars — High Impact",
+      "pattern": "Before → after rebuild"
     },
     {
       "id": "9XJE-2KNH-Y",
       "title": "Chrysler Hemi FirePower V8 Engine Rebuild Time-Lapse | Redline Rebuild - S1E3",
       "channel": "Hagerty",
-      "category": "Restoration"
+      "category": "Cars — High Impact",
+      "pattern": "Before → after rebuild"
     },
     {
       "id": "EyDpQpcPpuc",
       "title": "The World's Quickest Cars: Lucid Air Sapphire v Bugatti Chiron v Tesla Plaid - Cammisa's Drag Race",
       "channel": "Hagerty",
-      "category": "Drag Races"
+      "category": "Cars — High Impact",
+      "pattern": "Versus / showdown"
     },
     {
       "id": "DEpxG9AKkqs",
       "title": "Buick Nailhead V-8 engine rebuild time-lapse: from rusty to roaring | Redline Rebuilds - S3E3",
       "channel": "Hagerty",
-      "category": "Restoration"
+      "category": "Cars — High Impact",
+      "pattern": "Before → after rebuild"
     },
     {
       "id": "I1RYmUxUqso",
       "title": "11,000-hp HEMI V-8 engine time-lapse: DSR’s U.S. Army NHRA Top Fuel dragster",
       "channel": "Hagerty",
-      "category": "Restoration"
+      "category": "Cars — High Impact",
+      "pattern": "Versus / showdown"
     },
     {
       "id": "y0ygn8QKbGA",
       "title": "ULTRA RARE Cars in Suspended Animation for Future Generations - EXCLUSIVE ACCESS",
       "channel": "Hagerty",
-      "category": "Collections"
+      "category": "Cars — High Impact",
+      "pattern": "Rare-find reveal"
     },
     {
       "id": "GGn-5VoS-m8",
       "title": "Ford Model A 4-cylinder engine rebuild time-lapse | Redline Rebuilds - S3E4",
       "channel": "Hagerty",
-      "category": "Restoration"
+      "category": "Cars — High Impact",
+      "pattern": "Before → after rebuild"
     },
     {
       "id": "KW-HlCaKoz4",
       "title": "Uncovering $1,000,000 Barn Find | Barn Find Hunter - Ep. 16",
       "channel": "Hagerty",
-      "category": "Barn Finds"
-    },
-    {
-      "id": "2sCki6KlTf8",
-      "title": "The W124 Mercedes 500E was the world's most perfect sedan",
-      "channel": "Hagerty",
-      "category": "Car Reviews"
+      "category": "Cars — High Impact",
+      "pattern": "Rare-find reveal"
     },
     {
       "id": "uJy1fQW1-6c",
       "title": "Seized-up Ford V8 Engine from Barn Find Pantera Gets Restored | Redline Rebuild",
       "channel": "Hagerty",
-      "category": "Restoration"
+      "category": "Cars — High Impact",
+      "pattern": "Rare-find reveal"
     },
     {
       "id": "6S7T2ieiu54",
       "title": "Three SISTERS Inherit 40 Amazing Barn Finds From FATHER | Barn Find Hunter",
       "channel": "Hagerty",
-      "category": "Barn Finds"
+      "category": "Cars — High Impact",
+      "pattern": "Rare-find reveal"
     },
     {
       "id": "cBBZrjwqWZc",
       "title": "Will This Reshape The Car Industry? Juncheng Vehicle Co. Replicating Icons",
       "channel": "Hagerty",
-      "category": "Car Culture"
-    },
-    {
-      "id": "L6WDq0V5oBg",
-      "title": "Exclusive 2024 Tesla Cybertruck Full Review & Drag Race w R1T & Hummer",
-      "channel": "Hagerty",
-      "category": "Car Reviews"
+      "category": "Cars — High Impact",
+      "pattern": "Automotive hook"
     },
     {
       "id": "dpEzczHlmBQ",
       "title": "Rusty parts to running engine: Pontiac GTO V-8 engine time-lapse | Redline Rebuild - S2E4",
       "channel": "Hagerty",
-      "category": "Restoration"
+      "category": "Cars — High Impact",
+      "pattern": "Before → after rebuild"
     },
     {
       "id": "03JccH12_v0",
       "title": "World’s MOST Unusual Cars EVER made, Found In One Warehouse | Barn Find Hunter",
       "channel": "Hagerty",
-      "category": "Collections"
+      "category": "Cars — High Impact",
+      "pattern": "Rare-find reveal"
     },
     {
       "id": "A4pJhtKBl9A",
       "title": "ONLY Five Cars A Year, 100% Handmade, Tuksedo Garage Builds New Icons",
       "channel": "Hagerty",
-      "category": "Car Culture"
+      "category": "Cars — High Impact",
+      "pattern": "Automotive hook"
     },
     {
       "id": "diY4pmAnb1g",
       "title": "Part 2: Greatest barn find collection known to man | Barn Find Hunter - Ep. 94",
       "channel": "Hagerty",
-      "category": "Barn Finds"
+      "category": "Cars — High Impact",
+      "pattern": "Rare-find reveal"
     },
     {
       "id": "22rvpUecLts",
       "title": "The FLYING Tesla Roadster explained by the man who engineered it",
       "channel": "Hagerty",
-      "category": "Car Technology"
+      "category": "Cars — High Impact",
+      "pattern": "Before → after rebuild"
     },
     {
       "id": "mGNZ1SZ8sL8",
       "title": "Raptor R vs Cullinan, Urus, G63 AMG, Escalade V, Range Rover — Ultimate Drag Race",
       "channel": "Hagerty",
-      "category": "Drag Races"
-    },
-    {
-      "id": "CuiujPC8cmo",
-      "title": "2021 Toyota Supra meets the BMW M2 CS: the Mk4's real successor",
-      "channel": "Hagerty",
-      "category": "Car Reviews"
+      "category": "Cars — High Impact",
+      "pattern": "Versus / showdown"
     },
     {
       "id": "wlRKSmHgzdE",
       "title": "$4,000,000 Barn Find - Rare Ferrari AND 427 Cobra Hidden for Decades",
       "channel": "Hagerty",
-      "category": "Barn Finds"
+      "category": "Cars — High Impact",
+      "pattern": "Rare-find reveal"
     },
     {
       "id": "xHEQG9pW9jU",
       "title": "The World's Best-Sounding Drag Race: Lexus LFA vs Porsche Carrera GT vs Audi RS3",
       "channel": "Hagerty",
-      "category": "Drag Races"
+      "category": "Cars — High Impact",
+      "pattern": "Versus / showdown"
     },
     {
       "id": "ONCxPxtE7Xs",
       "title": "Engine build time-lapse 840-hp Dodge Demon Hemi V-8 | Redline Rebuilds - S3E1",
       "channel": "Hagerty",
-      "category": "Restoration"
+      "category": "Cars — High Impact",
+      "pattern": "Before → after rebuild"
     },
     {
       "id": "Q0D11031RFA",
       "title": "Tokyo Drift in real life: Underground car meet downtown Tokyo | Capturing Car Culture",
       "channel": "Hagerty",
-      "category": "Car Culture"
+      "category": "Cars — High Impact",
+      "pattern": "Automotive hook"
     },
     {
       "id": "tNZ30cLKMno",
       "title": "How fast is the new $50k Nissan Z? — New Z vs Supra vs Mustang Mach-1",
       "channel": "Hagerty",
-      "category": "Drag Races"
+      "category": "Cars — High Impact",
+      "pattern": "Versus / showdown"
     },
     {
       "id": "eWMsfAPHXi0",
       "title": "Ford Thunderbird Automatic Transmission Rebuild Time-Lapse | Redline Rebuild - S1E4",
       "channel": "Hagerty",
-      "category": "Restoration"
+      "category": "Cars — High Impact",
+      "pattern": "Before → after rebuild"
     },
     {
       "id": "N4OnuvJg9gM",
       "title": "World class car collection hidden in plain sight | Barn Find Hunter",
       "channel": "Hagerty",
-      "category": "Collections"
-    },
-    {
-      "id": "auLseKQSaFk",
-      "title": "GR Corolla vs GR Yaris w/ Civic Type R, Golf R, Lancia Delta Integrale",
-      "channel": "Hagerty",
-      "category": "Car Reviews"
-    },
-    {
-      "id": "yEKjBxlBQk4",
-      "title": "Corvette ZR1 vs Mustang GTD vs 911 GT3 RS: Record-Breaking Lap Battle",
-      "channel": "Hagerty",
-      "category": "Car Reviews"
+      "category": "Cars — High Impact",
+      "pattern": "Rare-find reveal"
     },
     {
       "id": "acSdPy38XKU",
       "title": "World's Fastest Pickups — Rivian R1T vs Ram TRX vs Ford Raptor vs Syclone",
       "channel": "Hagerty",
-      "category": "Drag Races"
+      "category": "Cars — High Impact",
+      "pattern": "Versus / showdown"
+    },
+    {
+      "id": "4hs3rzsEMug",
+      "title": "REBUILDING A WRECKED LAMBORGHINI SVJ",
+      "channel": "Mat Armstrong",
+      "category": "Cars — High Impact",
+      "pattern": "Before/after rebuild, wreck reveal, drag showdown or extreme car test"
+    },
+    {
+      "id": "7iXNvA8QOUw",
+      "title": "I REBUILT MY WRECKED LAMBORGHINI TO PROVE MY INSURANCE WRONG",
+      "channel": "Mat Armstrong",
+      "category": "Cars — High Impact",
+      "pattern": "Before/after rebuild, wreck reveal, drag showdown or extreme car test"
+    },
+    {
+      "id": "izhtAP7l-nk",
+      "title": "I REBUILT A WRECKED LAMBORGHINI URUS",
+      "channel": "Mat Armstrong MK2",
+      "category": "Cars — High Impact",
+      "pattern": "Before/after rebuild, wreck reveal, drag showdown or extreme car test"
+    },
+    {
+      "id": "GOg8tgzouM4",
+      "title": "I REBUILT A LAMBORGHINI THEN DROVE TO THE WORLDS RICHEST COUNTRY",
+      "channel": "Mat Armstrong",
+      "category": "Cars — High Impact",
+      "pattern": "Before/after rebuild, wreck reveal, drag showdown or extreme car test"
+    },
+    {
+      "id": "3uCIxYd_NZ4",
+      "title": "REUNITED WITH THE WRECKED PORSCHE GT3 I REBUILT",
+      "channel": "Mat Armstrong MK2",
+      "category": "Cars — High Impact",
+      "pattern": "Before/after rebuild, wreck reveal, drag showdown or extreme car test"
+    },
+    {
+      "id": "nBRYaphzSPQ",
+      "title": "First Wash in 12 Years: ABANDONED C5 Corvette",
+      "channel": "WD Detailing",
+      "category": "Cars — High Impact",
+      "pattern": "Before/after rebuild, wreck reveal, drag showdown or extreme car test"
+    },
+    {
+      "id": "9rqQgOERpDo",
+      "title": "Restoring an ABANDONED 1963 Split Window Corvette",
+      "channel": "WD Detailing",
+      "category": "Cars — High Impact",
+      "pattern": "Before/after rebuild, wreck reveal, drag showdown or extreme car test"
+    },
+    {
+      "id": "RurHZGQtbmg",
+      "title": "Lamborghini Aventador SVJ v Ferrari 812 v Porsche 911 Turbo S: DRAG RACE",
+      "channel": "carwow",
+      "category": "Cars — High Impact",
+      "pattern": "Before/after rebuild, wreck reveal, drag showdown or extreme car test"
+    },
+    {
+      "id": "nFTd2maGwAI",
+      "title": "Lamborghini SVJ v McLaren 720 v 911 Turbo S: DRAG RACE",
+      "channel": "carwow",
+      "category": "Cars — High Impact",
+      "pattern": "Before/after rebuild, wreck reveal, drag showdown or extreme car test"
+    },
+    {
+      "id": "tbm-izZisbw",
+      "title": "F1 Car v 1200hp Lamborghini v 1300hp GT-R NISMO: DRAG RACE",
+      "channel": "carwow",
+      "category": "Cars — High Impact",
+      "pattern": "Before/after rebuild, wreck reveal, drag showdown or extreme car test"
+    },
+    {
+      "id": "6r9TwQi5AEE",
+      "title": "Mullet Races the Turbo LS Honda That GAPPED Leroy Years Ago",
+      "channel": "Cleetus McFarland",
+      "category": "Cars — High Impact",
+      "pattern": "Before/after rebuild, wreck reveal, drag showdown or extreme car test"
+    },
+    {
+      "id": "dZA6JZRhQe4",
+      "title": "Leroy 2.0 Hits the Dragstrip and the BATTLE Begins",
+      "channel": "Cleetus McFarland",
+      "category": "Cars — High Impact",
+      "pattern": "Before/after rebuild, wreck reveal, drag showdown or extreme car test"
+    },
+    {
+      "id": "YAVNUDlkOZs",
+      "title": "Destroying an F250 in 10 minutes flat",
+      "channel": "WhistlinDiesel",
+      "category": "Cars — High Impact",
+      "pattern": "Before/after rebuild, wreck reveal, drag showdown or extreme car test"
+    },
+    {
+      "id": "40SF5JOJGD0",
+      "title": "Destroying my Grandpas Truck and not buying him a new one",
+      "channel": "WhistlinDiesel",
+      "category": "Cars — High Impact",
+      "pattern": "Before/after rebuild, wreck reveal, drag showdown or extreme car test"
+    },
+    {
+      "id": "6l45ClgsVyM",
+      "title": "Rebuilding A Flooded $2,000,000 McLaren P1 Part 16",
+      "channel": "Tavarish",
+      "category": "Cars — High Impact",
+      "pattern": "Before/after rebuild, wreck reveal, drag showdown or extreme car test"
+    },
+    {
+      "id": "_f-levD8D_Y",
+      "title": "Rebuilding A Flooded $2,000,000 McLaren P1 Part 1",
+      "channel": "Tavarish",
+      "category": "Cars — High Impact",
+      "pattern": "Before/after rebuild, wreck reveal, drag showdown or extreme car test"
+    },
+    {
+      "id": "njFW-iBjXjg",
+      "title": "Inside the world's craziest Batmobile",
+      "channel": "Supercar Blondie",
+      "category": "Cars — High Impact",
+      "pattern": "Before/after rebuild, wreck reveal, drag showdown or extreme car test"
+    },
+    {
+      "id": "WFnrNcg3DiM",
+      "title": "Ferrari 488 Pista Drag Race",
+      "channel": "carwow",
+      "category": "Cars — High Impact",
+      "pattern": "Before/after rebuild, wreck reveal, drag showdown or extreme car test"
+    },
+    {
+      "id": "PK_EJ3DyiiA",
+      "title": "WhistlinDiesel Cybertruck Durability Test 1",
+      "channel": "WhistlinDiesel",
+      "category": "Cars — High Impact",
+      "pattern": "Before/after rebuild, wreck reveal, drag showdown or extreme car test"
+    },
+    {
+      "id": "nCRSwgr7pNw",
+      "title": "First Wash in 12 Years: Abandoned Corvette",
+      "channel": "WD Detailing",
+      "category": "Cars — High Impact",
+      "pattern": "Before/after rebuild, wreck reveal, drag showdown or extreme car test"
+    },
+    {
+      "id": "PHAcOZ7E-pM",
+      "title": "I COMPLETED THE REBUILD BUGATTI SAID WAS IMPOSSIBLE",
+      "channel": "Mat Armstrong",
+      "category": "Cars — High Impact",
+      "pattern": "Before/after rebuild, wreck reveal, drag showdown or extreme car test"
+    },
+    {
+      "id": "ypsyfhywDC4",
+      "title": "REBUILDING THE CHEAPEST FERRARI 458",
+      "channel": "Mat Armstrong",
+      "category": "Cars — High Impact",
+      "pattern": "Before/after rebuild, wreck reveal, drag showdown or extreme car test"
+    },
+    {
+      "id": "qjsHaTrXrJQ",
+      "title": "I REBUILT MY WRECKED MERCEDES AMG GT63E",
+      "channel": "Mat Armstrong",
+      "category": "Cars — High Impact",
+      "pattern": "Before/after rebuild, wreck reveal, drag showdown or extreme car test"
+    },
+    {
+      "id": "tz0tO9zt87Y",
+      "title": "ATTEMPTING TO REBUILD A WRECKED BUGATTI CHIRON PURSPORT",
+      "channel": "Mat Armstrong",
+      "category": "Cars — High Impact",
+      "pattern": "Before/after rebuild, wreck reveal, drag showdown or extreme car test"
+    },
+    {
+      "id": "PSdiF3cDPVE",
+      "title": "ATTEMPTING THE JOB BUGATTI TOLD ME WAS IMPOSSIBLE",
+      "channel": "Mat Armstrong",
+      "category": "Cars — High Impact",
+      "pattern": "Before/after rebuild, wreck reveal, drag showdown or extreme car test"
+    },
+    {
+      "id": "TBYa1ONNtnw",
+      "title": "REBUILDING A WRECKED PORSCHE GT3RS IN 24 HOURS",
+      "channel": "Mat Armstrong",
+      "category": "Cars — High Impact",
+      "pattern": "Before/after rebuild, wreck reveal, drag showdown or extreme car test"
+    },
+    {
+      "id": "IetmepO6oWE",
+      "title": "I BOUGHT A WRECKED FERRARI 812 & ATTEMPTED TO REBUILD IT IN 24 HOURS",
+      "channel": "Mat Armstrong",
+      "category": "Cars — High Impact",
+      "pattern": "Before/after rebuild, wreck reveal, drag showdown or extreme car test"
+    },
+    {
+      "id": "4xcWRXZQXVI",
+      "title": "DRIVING TO THE DESERT IN A WRECKED RANGE ROVER I REBUILT",
+      "channel": "Mat Armstrong",
+      "category": "Cars — High Impact",
+      "pattern": "Before/after rebuild, wreck reveal, drag showdown or extreme car test"
+    },
+    {
+      "id": "cLL_Dte3Kks",
+      "title": "I BUILT MY DREAM SUPERCAR DRIVEWAY",
+      "channel": "Mat Armstrong",
+      "category": "Cars — High Impact",
+      "pattern": "Before/after rebuild, wreck reveal, drag showdown or extreme car test"
+    },
+    {
+      "id": "erdvVFXfos0",
+      "title": "REBUILDING A WRECKED LAMBORGHINI URUS FOR MY GIRLFRIEND",
+      "channel": "Mat Armstrong",
+      "category": "Cars — High Impact",
+      "pattern": "Before/after rebuild, wreck reveal, drag showdown or extreme car test"
+    },
+    {
+      "id": "wAp93eCHL3M",
+      "title": "I BOUGHT A WRECKED $330,000 FERRARI 296GTB",
+      "channel": "Mat Armstrong",
+      "category": "Cars — High Impact",
+      "pattern": "Before/after rebuild, wreck reveal, drag showdown or extreme car test"
+    },
+    {
+      "id": "cp47boI0_Vo",
+      "title": "I BOUGHT A WRECKED RANGE ROVER SVR & ATTEMPTED TO REBUILD IT IN 7 DAYS",
+      "channel": "Mat Armstrong",
+      "category": "Cars — High Impact",
+      "pattern": "Before/after rebuild, wreck reveal, drag showdown or extreme car test"
+    },
+    {
+      "id": "cIXm3rlFSXg",
+      "title": "I BOUGHT A WRECKED MCLAREN & REBUILT IT IN 9 DAYS",
+      "channel": "Mat Armstrong",
+      "category": "Cars — High Impact",
+      "pattern": "Before/after rebuild, wreck reveal, drag showdown or extreme car test"
+    },
+    {
+      "id": "DjFNrG6u9UQ",
+      "title": "I BOUGHT A WRECKED LAMBORGHINI URUS FOR MY GIRLFRIEND",
+      "channel": "Mat Armstrong",
+      "category": "Cars — High Impact",
+      "pattern": "Before/after rebuild, wreck reveal, drag showdown or extreme car test"
+    },
+    {
+      "id": "7vA55lfhTno",
+      "title": "I REBUILT A WRECKED LAMBORGHINI URUS THEN GAVE IT TO MY GIRLFRIEND",
+      "channel": "Mat Armstrong",
+      "category": "Cars — High Impact",
+      "pattern": "Before/after rebuild, wreck reveal, drag showdown or extreme car test"
+    },
+    {
+      "id": "sjlJj3V7M9I",
+      "title": "I REBUILT A WRECKED AUDI R8 THEN GAVE IT TO MY FRIEND",
+      "channel": "Mat Armstrong",
+      "category": "Cars — High Impact",
+      "pattern": "Before/after rebuild, wreck reveal, drag showdown or extreme car test"
+    },
+    {
+      "id": "qBp0QN_BZxs",
+      "title": "I BOUGHT A WRECKED LAMBORGHINI REVUELTO",
+      "channel": "Mat Armstrong",
+      "category": "Cars — High Impact",
+      "pattern": "Before/after rebuild, wreck reveal, drag showdown or extreme car test"
+    },
+    {
+      "id": "4nvu8ZZLUhM",
+      "title": "DRIVING THE WORLD'S MOST DANGEROUS ROAD IN MY WRECKED BMW M3",
+      "channel": "Mat Armstrong",
+      "category": "Cars — High Impact",
+      "pattern": "Before/after rebuild, wreck reveal, drag showdown or extreme car test"
+    },
+    {
+      "id": "fSDhja-kGJU",
+      "title": "I BOUGHT A WRECKED MERCEDES AMG GT63 & ATTEMPTED TO FIX IT",
+      "channel": "Mat Armstrong",
+      "category": "Cars — High Impact",
+      "pattern": "Before/after rebuild, wreck reveal, drag showdown or extreme car test"
+    },
+    {
+      "id": "cgZIJEsRmFg",
+      "title": "REBUILDING A WRECKED AUDI RS6 GT3 2",
+      "channel": "Mat Armstrong",
+      "category": "Cars — High Impact",
+      "pattern": "Before/after rebuild, wreck reveal, drag showdown or extreme car test"
+    },
+    {
+      "id": "k5ZR0ELyHak",
+      "title": "I BOUGHT A WRECKED LAMBORGHINI SVJ",
+      "channel": "Mat Armstrong",
+      "category": "Cars — High Impact",
+      "pattern": "Before/after rebuild, wreck reveal, drag showdown or extreme car test"
+    },
+    {
+      "id": "0e3GPea1Tyg",
+      "title": "$456,000 Squid Game In Real Life!",
+      "channel": "MrBeast",
+      "category": "Face + Scene",
+      "pattern": "Large creator face, scene contrast, money stakes, human reaction or extreme experiment"
+    },
+    {
+      "id": "KOEfDvr4DcQ",
+      "title": "Face Your Biggest Fear To Win $800,000",
+      "channel": "MrBeast",
+      "category": "Face + Scene",
+      "pattern": "Large creator face, scene contrast, money stakes, human reaction or extreme experiment"
+    },
+    {
+      "id": "__fmDj0ZJ1Q",
+      "title": "50 YouTube Legends Fight For $1,000,000",
+      "channel": "MrBeast",
+      "category": "Face + Scene",
+      "pattern": "Large creator face, scene contrast, money stakes, human reaction or extreme experiment"
+    },
+    {
+      "id": "2F0gwsOzj40",
+      "title": "Last To Leave Circle Wins $10,000",
+      "channel": "MrBeast Gaming",
+      "category": "Face + Scene",
+      "pattern": "Large creator face, scene contrast, money stakes, human reaction or extreme experiment"
+    },
+    {
+      "id": "DPZzrlFCD_I",
+      "title": "World's Largest Jello Pool",
+      "channel": "Mark Rober",
+      "category": "Face + Scene",
+      "pattern": "Large creator face, scene contrast, money stakes, human reaction or extreme experiment"
+    },
+    {
+      "id": "hFZFjoX2cGg",
+      "title": "Backyard Squirrel Maze 1.0",
+      "channel": "Mark Rober",
+      "category": "Face + Scene",
+      "pattern": "Large creator face, scene contrast, money stakes, human reaction or extreme experiment"
+    },
+    {
+      "id": "DTvS9lvRxZ8",
+      "title": "Backyard Squirrel Maze 2.0",
+      "channel": "Mark Rober",
+      "category": "Face + Scene",
+      "pattern": "Large creator face, scene contrast, money stakes, human reaction or extreme experiment"
+    },
+    {
+      "id": "VrKW58MS12g",
+      "title": "Glitterbomb Trap Catches Phone Scammer",
+      "channel": "Mark Rober",
+      "category": "Face + Scene",
+      "pattern": "Large creator face, scene contrast, money stakes, human reaction or extreme experiment"
+    },
+    {
+      "id": "BHiWygziyso",
+      "title": "World's Largest Devil's Toothpaste Explosion",
+      "channel": "Mark Rober",
+      "category": "Face + Scene",
+      "pattern": "Large creator face, scene contrast, money stakes, human reaction or extreme experiment"
+    },
+    {
+      "id": "h4T_LlK1VE4",
+      "title": "Glitterbomb 3.0 vs Porch Pirates",
+      "channel": "Mark Rober",
+      "category": "Face + Scene",
+      "pattern": "Large creator face, scene contrast, money stakes, human reaction or extreme experiment"
+    },
+    {
+      "id": "e09xig209cQ",
+      "title": "World's Tallest Elephant Toothpaste Volcano",
+      "channel": "Mark Rober",
+      "category": "Face + Scene",
+      "pattern": "Large creator face, scene contrast, money stakes, human reaction or extreme experiment"
+    },
+    {
+      "id": "tnTPaLOaHz8",
+      "title": "$10,000 Every Day You Survive In A Grocery Store",
+      "channel": "MrBeast",
+      "category": "Face + Scene",
+      "pattern": "Large creator face, scene contrast, money stakes, human reaction or extreme experiment"
+    },
+    {
+      "id": "9RhWXPcKBI8",
+      "title": "Survive 100 Days Trapped, Win $500,000",
+      "channel": "MrBeast",
+      "category": "Face + Scene",
+      "pattern": "Large creator face, scene contrast, money stakes, human reaction or extreme experiment"
+    },
+    {
+      "id": "p6QAMEdB_BM",
+      "title": "24 Hours To Live Challenge",
+      "channel": "Airrack",
+      "category": "Face + Scene",
+      "pattern": "Large creator face, scene contrast, money stakes, human reaction or extreme experiment"
+    },
+    {
+      "id": "QQGm9DLdgVo",
+      "title": "Youtubers Control My Life for 24 Hours Extreme",
+      "channel": "Airrack",
+      "category": "Face + Scene",
+      "pattern": "Large creator face, scene contrast, money stakes, human reaction or extreme experiment"
+    },
+    {
+      "id": "Q_xwiljjLiE",
+      "title": "Ultimate Fort Battle",
+      "channel": "Dude Perfect",
+      "category": "Face + Scene",
+      "pattern": "Large creator face, scene contrast, money stakes, human reaction or extreme experiment"
+    },
+    {
+      "id": "wSB9JvsBT4M",
+      "title": "Bowling Trick Shots 2: World's Longest STRIKE",
+      "channel": "Dude Perfect",
+      "category": "Face + Scene",
+      "pattern": "Large creator face, scene contrast, money stakes, human reaction or extreme experiment"
+    },
+    {
+      "id": "CACAmH4r1fw",
+      "title": "WORLD'S LONGEST STRIKE Bowling Trick Shots",
+      "channel": "Dude Perfect",
+      "category": "Face + Scene",
+      "pattern": "Large creator face, scene contrast, money stakes, human reaction or extreme experiment"
+    },
+    {
+      "id": "83QH4ifjvzM",
+      "title": "GIANT BOUNCY BALL Drop from 165m Dam",
+      "channel": "How Ridiculous",
+      "category": "Face + Scene",
+      "pattern": "Large creator face, scene contrast, money stakes, human reaction or extreme experiment"
+    },
+    {
+      "id": "HEQcQm21DlY",
+      "title": "We Dropped The WORLD’S LARGEST WATER BALLOON From a 200ft Crane",
+      "channel": "How Ridiculous",
+      "category": "Face + Scene",
+      "pattern": "Large creator face, scene contrast, money stakes, human reaction or extreme experiment"
+    },
+    {
+      "id": "4SNThp0YiU4",
+      "title": "50 YouTubers Fight For $1,000,000",
+      "channel": "MrBeast",
+      "category": "Face + Scene",
+      "pattern": "Large creator face, scene contrast, money stakes, human reaction or extreme experiment"
+    },
+    {
+      "id": "UPrkC1LdlLY",
+      "title": "Survive 100 Days In Nuclear Bunker, Win $500,000",
+      "channel": "MrBeast",
+      "category": "Face + Scene",
+      "pattern": "Large creator face, scene contrast, money stakes, human reaction or extreme experiment"
+    },
+    {
+      "id": "mwKJfNYwvm8",
+      "title": "I Built 100 Wells In Africa",
+      "channel": "MrBeast",
+      "category": "Face + Scene",
+      "pattern": "Large creator face, scene contrast, money stakes, human reaction or extreme experiment"
+    },
+    {
+      "id": "3ryID_SwU5E",
+      "title": "$1 vs $100,000,000 House",
+      "channel": "MrBeast",
+      "category": "Face + Scene",
+      "pattern": "Large creator face, scene contrast, money stakes, human reaction or extreme experiment"
+    },
+    {
+      "id": "l-nMKJ5J3Uc",
+      "title": "Ages 1 - 100 Decide Who Wins $250,000",
+      "channel": "MrBeast",
+      "category": "Face + Scene",
+      "pattern": "Large creator face, scene contrast, money stakes, human reaction or extreme experiment"
+    },
+    {
+      "id": "7XnlcNfgllA",
+      "title": "SIDEMEN VS MR BEAST $1,000,000 CHALLENGE",
+      "channel": "Sidemen",
+      "category": "Face + Scene",
+      "pattern": "Large creator face, scene contrast, money stakes, human reaction or extreme experiment"
+    },
+    {
+      "id": "zo7i8VTpfNM",
+      "title": "Would You Risk Dying For $500,000",
+      "channel": "MrBeast",
+      "category": "Face + Scene",
+      "pattern": "Large creator face, scene contrast, money stakes, human reaction or extreme experiment"
+    },
+    {
+      "id": "Twn_4AW0M6U",
+      "title": "My Rock, Paper, Scissors Robot Never Loses",
+      "channel": "Mark Rober",
+      "category": "Face + Scene",
+      "pattern": "Large creator face, scene contrast, money stakes, human reaction or extreme experiment"
+    },
+    {
+      "id": "Vv8RN_mKyi4",
+      "title": "I Gave 3 Subscribers My Credit Card",
+      "channel": "Mark Rober",
+      "category": "Face + Scene",
+      "pattern": "Large creator face, scene contrast, money stakes, human reaction or extreme experiment"
+    },
+    {
+      "id": "Xg1ro-zG7AM",
+      "title": "Engineers vs Junkyard RC Car Death Match",
+      "channel": "Mark Rober",
+      "category": "Face + Scene",
+      "pattern": "Large creator face, scene contrast, money stakes, human reaction or extreme experiment"
+    },
+    {
+      "id": "WIxNjkGr0vs",
+      "title": "SIDEMEN VS JYNXZI",
+      "channel": "MoreSidemen",
+      "category": "Face + Scene",
+      "pattern": "Creator close-ups, reactions, group faces and challenge stakes"
+    },
+    {
+      "id": "5fVkjhmDfRY",
+      "title": "SIDEMEN 1 VS 100",
+      "channel": "Sidemen",
+      "category": "Face + Scene",
+      "pattern": "Creator close-ups, reactions, group faces and challenge stakes"
+    },
+    {
+      "id": "HKMuWVlqM6c",
+      "title": "KSI VS THE SIDEMEN",
+      "channel": "Sidemen",
+      "category": "Face + Scene",
+      "pattern": "Creator close-ups, reactions, group faces and challenge stakes"
+    },
+    {
+      "id": "VYEtNWp5VgA",
+      "title": "20 WOMEN VS 1 SIDEMEN: HARRY EDITION",
+      "channel": "Sidemen",
+      "category": "Face + Scene",
+      "pattern": "Creator close-ups, reactions, group faces and challenge stakes"
+    },
+    {
+      "id": "qG3AS3RKlF0",
+      "title": "20 WOMEN VS 1 SIDEMEN: CALLUX EDITION",
+      "channel": "Sidemen",
+      "category": "Face + Scene",
+      "pattern": "Creator close-ups, reactions, group faces and challenge stakes"
+    },
+    {
+      "id": "NNePgYyI-Ns",
+      "title": "SIDEMEN REVERSE 20 VS 1: TANA MONGEAU EDITION",
+      "channel": "Sidemen",
+      "category": "Face + Scene",
+      "pattern": "Creator close-ups, reactions, group faces and challenge stakes"
+    },
+    {
+      "id": "M0zEjvvTsoc",
+      "title": "20 WOMEN VS 1 SIDEMEN: LOGAN PAUL EDITION",
+      "channel": "Sidemen",
+      "category": "Face + Scene",
+      "pattern": "Creator close-ups, reactions, group faces and challenge stakes"
+    },
+    {
+      "id": "qP9U9NEaQHE",
+      "title": "SIDEMEN $100,000 VS $100 CHRISTMAS MOVIE",
+      "channel": "Sidemen",
+      "category": "Face + Scene",
+      "pattern": "Creator close-ups, reactions, group faces and challenge stakes"
+    },
+    {
+      "id": "9-uv5_KHIvA",
+      "title": "SIDEMEN $100,000 VS $100 ROAD TRIP USA EDITION",
+      "channel": "Sidemen",
+      "category": "Face + Scene",
+      "pattern": "Creator close-ups, reactions, group faces and challenge stakes"
+    },
+    {
+      "id": "5NxKNrfqUjs",
+      "title": "SIDEMEN $20,000 VS $200 HOLIDAY EUROPE EDITION",
+      "channel": "Sidemen",
+      "category": "Face + Scene",
+      "pattern": "Creator close-ups, reactions, group faces and challenge stakes"
+    },
+    {
+      "id": "EE6YRQABzEI",
+      "title": "SIDEMEN $100,000 VS $100 HOLIDAY USA EDITION",
+      "channel": "Sidemen",
+      "category": "Face + Scene",
+      "pattern": "Creator close-ups, reactions, group faces and challenge stakes"
+    },
+    {
+      "id": "bOe6SO68VVI",
+      "title": "SIDEMEN LAST TO FALL ASLEEP CHALLENGE USA EDITION",
+      "channel": "Sidemen",
+      "category": "Face + Scene",
+      "pattern": "Creator close-ups, reactions, group faces and challenge stakes"
+    },
+    {
+      "id": "9VRqCrC_FRA",
+      "title": "SIDEMEN HIDE & SEEK VS 30 YOUTUBERS AT F1 RACE TRACK",
+      "channel": "Sidemen",
+      "category": "Face + Scene",
+      "pattern": "Creator close-ups, reactions, group faces and challenge stakes"
+    },
+    {
+      "id": "KBdFh8t1t-g",
+      "title": "SIDEMEN $20,000 vs $200 HOLIDAY ASIA EDITION",
+      "channel": "Sidemen",
+      "category": "Face + Scene",
+      "pattern": "Creator close-ups, reactions, group faces and challenge stakes"
+    },
+    {
+      "id": "q53G5hZ9M10",
+      "title": "SIDEMEN VS DARTS PRO",
+      "channel": "MoreSidemen",
+      "category": "Face + Scene",
+      "pattern": "Creator close-ups, reactions, group faces and challenge stakes"
+    },
+    {
+      "id": "BcOP1ZEOTo0",
+      "title": "SIDEMEN YOUTUBER PUB QUIZ",
+      "channel": "Sidemen",
+      "category": "Face + Scene",
+      "pattern": "Creator close-ups, reactions, group faces and challenge stakes"
+    },
+    {
+      "id": "hGi7FmY-z8E",
+      "title": "We Asked Side+ To Name ____ And They Said ____",
+      "channel": "SidemenReacts",
+      "category": "Face + Scene",
+      "pattern": "Creator close-ups, reactions, group faces and challenge stakes"
+    },
+    {
+      "id": "KF8I09WBtEI",
+      "title": "SIDEMEN TINDER IN REAL LIFE 3",
+      "channel": "Sidemen",
+      "category": "Face + Scene",
+      "pattern": "Creator close-ups, reactions, group faces and challenge stakes"
+    },
+    {
+      "id": "r0-PQTFpfIg",
+      "title": "SIDEMEN GO BACK TO ONLINE SCHOOL",
+      "channel": "Sidemen",
+      "category": "Face + Scene",
+      "pattern": "Creator close-ups, reactions, group faces and challenge stakes"
+    },
+    {
+      "id": "LLumNtcSePs",
+      "title": "SIDEMEN $10,000 vs $100 CHRISTMAS DAY",
+      "channel": "Sidemen",
+      "category": "Face + Scene",
+      "pattern": "Creator close-ups, reactions, group faces and challenge stakes"
+    },
+    {
+      "id": "ex1iFyfLUTM",
+      "title": "SIDEMEN TINDER IN REAL LIFE UK YOUTUBE EDITION",
+      "channel": "Sidemen",
+      "category": "Face + Scene",
+      "pattern": "Creator close-ups, reactions, group faces and challenge stakes"
+    },
+    {
+      "id": "UY3Px46WFfc",
+      "title": "SIDEMEN 70,000 CALORIES CHALLENGE IN LOCKDOWN",
+      "channel": "Sidemen",
+      "category": "Face + Scene",
+      "pattern": "Creator close-ups, reactions, group faces and challenge stakes"
+    },
+    {
+      "id": "7CmPRrtzMrU",
+      "title": "SIDEMEN $20,000 VS $200 HOLIDAY ORANGE TEAM EXTENDED CUT",
+      "channel": "MoreSidemen",
+      "category": "Face + Scene",
+      "pattern": "Creator close-ups, reactions, group faces and challenge stakes"
+    },
+    {
+      "id": "mevxWTQwEa8",
+      "title": "SIDEMEN HAVE 5 MINUTES TO SPEND $100,000",
+      "channel": "Sidemen",
+      "category": "Face + Scene",
+      "pattern": "Creator close-ups, reactions, group faces and challenge stakes"
+    },
+    {
+      "id": "YRR67fKPqQE",
+      "title": "SIDEMEN ELIMINATION CROSSBAR CHALLENGE",
+      "channel": "MoreSidemen",
+      "category": "Face + Scene",
+      "pattern": "Creator close-ups, reactions, group faces and challenge stakes"
+    },
+    {
+      "id": "M8tZaZPPWL8",
+      "title": "SIDEMEN $20,000 VS $200 HOTEL EUROPE EDITION",
+      "channel": "Sidemen",
+      "category": "Face + Scene",
+      "pattern": "Creator close-ups, reactions, group faces and challenge stakes"
+    },
+    {
+      "id": "hdAbpuYB400",
+      "title": "SIDEMEN vs W2S FOOTBALL CHALLENGE",
+      "channel": "Sidemen",
+      "category": "Face + Scene",
+      "pattern": "Creator close-ups, reactions, group faces and challenge stakes"
+    },
+    {
+      "id": "ouM8z-4Uw4A",
+      "title": "SIDEMEN VS YOUTUBE ALLSTARS FOOTBALL CHALLENGE",
+      "channel": "Sidemen",
+      "category": "Face + Scene",
+      "pattern": "Creator close-ups, reactions, group faces and challenge stakes"
+    },
+    {
+      "id": "OfaEJuVWEh8",
+      "title": "SIDEMEN REACT TO HOW TO BE WROETOSHAW",
+      "channel": "SidemenReacts",
+      "category": "Face + Scene",
+      "pattern": "Creator close-ups, reactions, group faces and challenge stakes"
+    },
+    {
+      "id": "3zQ_x4E9Nak",
+      "title": "SIDEMEN AMONG US PROXIMITY CHAT BUT EVERYONE'S A JESTER",
+      "channel": "MoreSidemen",
+      "category": "Face + Scene",
+      "pattern": "Creator close-ups, reactions, group faces and challenge stakes"
+    },
+    {
+      "id": "PfxMpJAwrQU",
+      "title": "SIDEMEN IS IT REAL OR CAKE?",
+      "channel": "MoreSidemen",
+      "category": "Face + Scene",
+      "pattern": "Creator close-ups, reactions, group faces and challenge stakes"
+    },
+    {
+      "id": "_y7lWuUo7oM",
+      "title": "SIDEMEN AGREE OR DISAGREE",
+      "channel": "MoreSidemen",
+      "category": "Face + Scene",
+      "pattern": "Creator close-ups, reactions, group faces and challenge stakes"
+    },
+    {
+      "id": "4gdIqRtbgNg",
+      "title": "SIDEMEN LIARS BAR IN REAL LIFE",
+      "channel": "MoreSidemen",
+      "category": "Face + Scene",
+      "pattern": "Creator close-ups, reactions, group faces and challenge stakes"
+    },
+    {
+      "id": "WuM8OTFRcfQ",
+      "title": "SIDEMEN WEAKEST LINK: SUDDEN DEATH EDITION",
+      "channel": "MoreSidemen",
+      "category": "Face + Scene",
+      "pattern": "Creator close-ups, reactions, group faces and challenge stakes"
+    },
+    {
+      "id": "cUtFFgg0axU",
+      "title": "SIDEMEN SILENT CHALLENGE",
+      "channel": "MoreSidemen",
+      "category": "Face + Scene",
+      "pattern": "Creator close-ups, reactions, group faces and challenge stakes"
+    },
+    {
+      "id": "Jd0TKZHqFlA",
+      "title": "SIDEMEN LIARS BAR: KSI EDITION",
+      "channel": "MoreSidemen",
+      "category": "Face + Scene",
+      "pattern": "Creator close-ups, reactions, group faces and challenge stakes"
+    },
+    {
+      "id": "ZP98do5Vc_U",
+      "title": "SIDEMEN vs SIDEMEN TEAM FOOTBALL CHALLENGE",
+      "channel": "MoreSidemen",
+      "category": "Face + Scene",
+      "pattern": "Creator close-ups, reactions, group faces and challenge stakes"
+    },
+    {
+      "id": "bxMIB8S4OW8",
+      "title": "SIDEMEN STOP ME WHEN YOU HEAR",
+      "channel": "MoreSidemen",
+      "category": "Face + Scene",
+      "pattern": "Creator close-ups, reactions, group faces and challenge stakes"
+    },
+    {
+      "id": "MIalP0CQEF8",
+      "title": "Destroy The Unbreakable Box, Win £10,000",
+      "channel": "Beta Squad",
+      "category": "Face + Scene",
+      "pattern": "Creator close-ups, reactions, group faces and challenge stakes"
+    },
+    {
+      "id": "Tg01QJ7s08E",
+      "title": "False Confession: How the Police Psychologically Breaks Down Suspects",
+      "channel": "Documentary",
+      "category": "Crime & Investigation",
+      "pattern": "Interrogation close-up, suspect reaction, evidence and case reveal"
+    },
+    {
+      "id": "Ssru6l4NTvM",
+      "title": "What It's Like to Interrogate a Manipulator",
+      "channel": "Mind Of A Criminal",
+      "category": "Crime & Investigation",
+      "pattern": "Interrogation close-up, suspect reaction, evidence and case reveal"
+    },
+    {
+      "id": "Tp708eRTthY",
+      "title": "When a Killer gets Manipulated into Confessing",
+      "channel": "Mind Of A Criminal",
+      "category": "Crime & Investigation",
+      "pattern": "Interrogation close-up, suspect reaction, evidence and case reveal"
+    },
+    {
+      "id": "r8JHC3lUMis",
+      "title": "Shaun Attwood's Interrogations",
+      "channel": "JCS",
+      "category": "Crime & Investigation",
+      "pattern": "Interrogation close-up, suspect reaction, evidence and case reveal"
+    },
+    {
+      "id": "KFAwQ-lhSOA",
+      "title": "The Interrogation of Christopher Garnier",
+      "channel": "JCS",
+      "category": "Crime & Investigation",
+      "pattern": "Interrogation close-up, suspect reaction, evidence and case reveal"
+    },
+    {
+      "id": "H1E39N-vmXE",
+      "title": "The Interrogation of George the 5th",
+      "channel": "JCS",
+      "category": "Crime & Investigation",
+      "pattern": "Interrogation close-up, suspect reaction, evidence and case reveal"
+    },
+    {
+      "id": "5fmhLRkeruM",
+      "title": "The Most Compelling Police Interrogations",
+      "channel": "JCS",
+      "category": "Crime & Investigation",
+      "pattern": "Interrogation close-up, suspect reaction, evidence and case reveal"
+    },
+    {
+      "id": "84TT89V7_Yo",
+      "title": "The Interrogations of Mr. Mathews and Miss Hoare",
+      "channel": "JCS",
+      "category": "Crime & Investigation",
+      "pattern": "Interrogation close-up, suspect reaction, evidence and case reveal"
+    },
+    {
+      "id": "MYK_eVpRyqc",
+      "title": "The Most Compelling Police Interrogations: Medina, SOG, Ersland",
+      "channel": "JCS",
+      "category": "Crime & Investigation",
+      "pattern": "Interrogation close-up, suspect reaction, evidence and case reveal"
+    },
+    {
+      "id": "lJpZxkQ_dso",
+      "title": "Life After Prison",
+      "channel": "JCS",
+      "category": "Crime & Investigation",
+      "pattern": "Interrogation close-up, suspect reaction, evidence and case reveal"
+    },
+    {
+      "id": "55iy85X15Cc",
+      "title": "Young Prisoners: First Degree Murder",
+      "channel": "JCS",
+      "category": "Crime & Investigation",
+      "pattern": "Interrogation close-up, suspect reaction, evidence and case reveal"
+    },
+    {
+      "id": "BlqFUmRamN4",
+      "title": "Young Prisoners: Vehicular Manslaughter",
+      "channel": "JCS",
+      "category": "Crime & Investigation",
+      "pattern": "Interrogation close-up, suspect reaction, evidence and case reveal"
+    },
+    {
+      "id": "yRb4NrKtXq4",
+      "title": "Life In Juvie High-Max",
+      "channel": "JCS",
+      "category": "Crime & Investigation",
+      "pattern": "Interrogation close-up, suspect reaction, evidence and case reveal"
+    },
+    {
+      "id": "poOgEoN9J0E",
+      "title": "The Most Compelling Prison Interviews",
+      "channel": "JCS",
+      "category": "Crime & Investigation",
+      "pattern": "Interrogation close-up, suspect reaction, evidence and case reveal"
+    },
+    {
+      "id": "OMSI2qQ5EX0",
+      "title": "The Interrogation of Jodi Arias",
+      "channel": "JCS",
+      "category": "Crime & Investigation",
+      "pattern": "Interrogation close-up, suspect reaction, evidence and case reveal"
+    },
+    {
+      "id": "d8mByf4CRis",
+      "title": "The Most Compelling Police Interrogations",
+      "channel": "JCS",
+      "category": "Crime & Investigation",
+      "pattern": "Interrogation close-up, suspect reaction, evidence and case reveal"
+    },
+    {
+      "id": "Ly3FfI7XrmY",
+      "title": "The Most Compelling Police Interrogations Pt 2",
+      "channel": "JCS",
+      "category": "Crime & Investigation",
+      "pattern": "Interrogation close-up, suspect reaction, evidence and case reveal"
+    },
+    {
+      "id": "D7-3CA_BaAw",
+      "title": "Police Interrogations",
+      "channel": "JCS",
+      "category": "Crime & Investigation",
+      "pattern": "Interrogation close-up, suspect reaction, evidence and case reveal"
+    },
+    {
+      "id": "_WnhP91NJeU",
+      "title": "Police Interrogations",
+      "channel": "JCS",
+      "category": "Crime & Investigation",
+      "pattern": "Interrogation close-up, suspect reaction, evidence and case reveal"
+    },
+    {
+      "id": "3JbjrGT84xk",
+      "title": "Police Interrogations",
+      "channel": "JCS",
+      "category": "Crime & Investigation",
+      "pattern": "Interrogation close-up, suspect reaction, evidence and case reveal"
+    },
+    {
+      "id": "5izGovLYoF0",
+      "title": "Police Interrogations",
+      "channel": "JCS",
+      "category": "Crime & Investigation",
+      "pattern": "Interrogation close-up, suspect reaction, evidence and case reveal"
+    },
+    {
+      "id": "wM5e-8WwgyE",
+      "title": "The Truth About Narcissism",
+      "channel": "JCS",
+      "category": "Crime & Investigation",
+      "pattern": "Interrogation close-up, suspect reaction, evidence and case reveal"
+    },
+    {
+      "id": "2AWmgbaf97I",
+      "title": "The Case of Chris Watts Pt 4",
+      "channel": "JCS",
+      "category": "Crime & Investigation",
+      "pattern": "Interrogation close-up, suspect reaction, evidence and case reveal"
+    },
+    {
+      "id": "6RqPFZsXSu0",
+      "title": "Christina's Prison Story",
+      "channel": "JCS",
+      "category": "Crime & Investigation",
+      "pattern": "Interrogation close-up, suspect reaction, evidence and case reveal"
+    },
+    {
+      "id": "tfZJ0_pGCRs",
+      "title": "The Insanity Defense Pt 1",
+      "channel": "JCS",
+      "category": "Crime & Investigation",
+      "pattern": "Interrogation close-up, suspect reaction, evidence and case reveal"
+    },
+    {
+      "id": "QSQUxqlAjHg",
+      "title": "Interrogations of Amber Hilberling & Cameron Rogers",
+      "channel": "JCS",
+      "category": "Crime & Investigation",
+      "pattern": "Interrogation close-up, suspect reaction, evidence and case reveal"
+    },
+    {
+      "id": "IFcl3dm3LM8",
+      "title": "The Case of Grant Amato",
+      "channel": "JCS",
+      "category": "Crime & Investigation",
+      "pattern": "Interrogation close-up, suspect reaction, evidence and case reveal"
+    },
+    {
+      "id": "w9SBNkZ3qoM",
+      "title": "The Case of Phoenix Sinclair",
+      "channel": "JCS",
+      "category": "Crime & Investigation",
+      "pattern": "Interrogation close-up, suspect reaction, evidence and case reveal"
+    },
+    {
+      "id": "cWgc_4WyYew",
+      "title": "The Psychology of an Incel: Case of Alek Minassian",
+      "channel": "JCS",
+      "category": "Crime & Investigation",
+      "pattern": "Interrogation close-up, suspect reaction, evidence and case reveal"
+    },
+    {
+      "id": "hneR5LqrNw4",
+      "title": "The Most Compelling Police Interrogations",
+      "channel": "JCS",
+      "category": "Crime & Investigation",
+      "pattern": "Interrogation close-up, suspect reaction, evidence and case reveal"
+    },
+    {
+      "id": "JovtmKFxi3c",
+      "title": "China: Power and Prosperity",
+      "channel": "PBS NewsHour",
+      "category": "World Power & Conflict",
+      "pattern": "Leader face-off, military map, country comparison and geopolitical stakes"
+    },
+    {
+      "id": "t4ew0cbG1IU",
+      "title": "China, the U.S. & the Rise of Xi Jinping",
+      "channel": "FRONTLINE PBS",
+      "category": "World Power & Conflict",
+      "pattern": "Leader face-off, military map, country comparison and geopolitical stakes"
+    },
+    {
+      "id": "i8JAjG7QZdg",
+      "title": "America vs China: the Chip War",
+      "channel": "Best Documentary",
+      "category": "World Power & Conflict",
+      "pattern": "Leader face-off, military map, country comparison and geopolitical stakes"
+    },
+    {
+      "id": "qcVBHQa88xQ",
+      "title": "America v China: a new kind of cold war",
+      "channel": "The Economist",
+      "category": "World Power & Conflict",
+      "pattern": "Leader face-off, military map, country comparison and geopolitical stakes"
+    },
+    {
+      "id": "LYSwAy8Xk-E",
+      "title": "How is XI JINPING defeating the USA?",
+      "channel": "VisualPolitik EN",
+      "category": "World Power & Conflict",
+      "pattern": "Leader face-off, military map, country comparison and geopolitical stakes"
+    },
+    {
+      "id": "pZ0yERAn_AI",
+      "title": "The US Military's Problems DEFEATING CHINA",
+      "channel": "VisualPolitik",
+      "category": "World Power & Conflict",
+      "pattern": "Leader face-off, military map, country comparison and geopolitical stakes"
+    },
+    {
+      "id": "xBY5veWGBd8",
+      "title": "How the US & China Are Preparing to Fight Total War",
+      "channel": "RealLifeLore",
+      "category": "World Power & Conflict",
+      "pattern": "Leader face-off, military map, country comparison and geopolitical stakes"
+    },
+    {
+      "id": "p6sCsOdqXQw",
+      "title": "Will China Invade Taiwan Next?",
+      "channel": "RealLifeLore",
+      "category": "World Power & Conflict",
+      "pattern": "Leader face-off, military map, country comparison and geopolitical stakes"
+    },
+    {
+      "id": "_Yk2auGtnOk",
+      "title": "CHINA vs UNITED STATES: Military Base Comparison",
+      "channel": "The Infographics Show",
+      "category": "World Power & Conflict",
+      "pattern": "Leader face-off, military map, country comparison and geopolitical stakes"
+    },
+    {
+      "id": "LIj5orZFJhg",
+      "title": "CHINA vs UNITED STATES: Army Base Comparison",
+      "channel": "The Infographics Show",
+      "category": "World Power & Conflict",
+      "pattern": "Leader face-off, military map, country comparison and geopolitical stakes"
+    },
+    {
+      "id": "lakdZIuZe7c",
+      "title": "How NATO & Russia are Preparing to Fight Total War",
+      "channel": "RealLifeLore",
+      "category": "World Power & Conflict",
+      "pattern": "Leader face-off, military map, country comparison and geopolitical stakes"
+    },
+    {
+      "id": "si9Phc9ArpU",
+      "title": "Why Finland Joining NATO Checkmates Russia",
+      "channel": "RealLifeLore",
+      "category": "World Power & Conflict",
+      "pattern": "Leader face-off, military map, country comparison and geopolitical stakes"
+    },
+    {
+      "id": "kVaBlat06Sw",
+      "title": "Why 94% of China Lives East of This Line",
+      "channel": "RealLifeLore",
+      "category": "World Power & Conflict",
+      "pattern": "Leader face-off, military map, country comparison and geopolitical stakes"
+    },
+    {
+      "id": "KiaukPUV6Hg",
+      "title": "Why China is Shrinking VERY Fast",
+      "channel": "RealLifeLore",
+      "category": "World Power & Conflict",
+      "pattern": "Leader face-off, military map, country comparison and geopolitical stakes"
+    },
+    {
+      "id": "If61baWF4GE",
+      "title": "Why Russia is Invading Ukraine",
+      "channel": "RealLifeLore",
+      "category": "World Power & Conflict",
+      "pattern": "Leader face-off, military map, country comparison and geopolitical stakes"
     }
   ]
 }
