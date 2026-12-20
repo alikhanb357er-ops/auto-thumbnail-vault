@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-20",
-  "count": 11,
+  "count": 20,
   "notice": "Verified YouTube video records. Public view counts are not CTR; omit them unless independently verified. Append only real video IDs with source links and preserve existing entries.",
   "videos": [
     {
@@ -79,6 +79,68 @@
       "channel": "Hagerty",
       "category": "Barn Finds",
       "source": "https://www.youtube.com/watch?v=f9YSOUnm3vE"
+    },
+    {
+      "id": "sZ7Jlq9mQrY",
+      "title": "Lamborghini Aventador vs Tesla Model X - DRAG & ROLLING RACE",
+      "channel": "carwow",
+      "category": "Drag Races",
+      "performance": "22.2M public views"
+    },
+    {
+      "id": "qLvpLGFacjQ",
+      "title": "Lamborghini Aventador S v Tesla Model S P100D - DRAG RACE, ROLLING RACE & BRAKE TEST",
+      "channel": "carwow",
+      "category": "Drag Races",
+      "performance": "18.0M public views"
+    },
+    {
+      "id": "q545sJ_eIb4",
+      "title": "The World's Biggest DRAG RACE",
+      "channel": "carwow",
+      "category": "Drag Races",
+      "performance": "4.0M public views"
+    },
+    {
+      "id": "PCzCqqVGQYE",
+      "title": "F1 Car vs World's FASTEST Hypercars: DRAG RACE",
+      "channel": "carwow",
+      "category": "Drag Races",
+      "performance": "8.4M public views"
+    },
+    {
+      "id": "IxYg1IDrJUs",
+      "title": "RS 3 v A45 AMG v Civic Type R v Golf R v Focus RS - DRAG & ROLLING RACE",
+      "channel": "carwow",
+      "category": "Drag Races",
+      "performance": "15.8M public views"
+    },
+    {
+      "id": "OYCvbBijvQM",
+      "title": "AMG GT C vs Audi R8 vs McLaren 570S vs BMW i8 - Roadsters ROOF, DRAG and ROLLING RACE!",
+      "channel": "carwow",
+      "category": "Drag Races",
+      "performance": "15.7M public views"
+    },
+    {
+      "id": "QkfYX_4ZvNs",
+      "title": "Ford Mustang v Chevy Camaro v Dodge Hellcat Redeye: DRAG RACE",
+      "channel": "carwow",
+      "category": "Drag Races",
+      "performance": "14.4M public views"
+    },
+    {
+      "id": "W5saoYQIlh8",
+      "title": "Chevy Small-Block V8 Engine Rebuild Time-Lapse | Redline Rebuild - S1E1",
+      "channel": "Hagerty",
+      "category": "Restoration",
+      "performance": "10.1M public views"
+    },
+    {
+      "id": "8IXiQPkRyOg",
+      "title": "Building Cheap vs Expensive Mustangs – HiLow is Back!",
+      "channel": "Donut",
+      "category": "Modifications"
     }
   ]
 }
