@@ -1,0 +1,42 @@
+{
+  "updatedAt": "2026-12-20",
+  "count": 5,
+  "notice": "Starter collection of real automotive YouTube references. Public views are not click-through rates. Append verified video IDs to expand; preserve existing entries.",
+  "videos": [
+    {
+      "id": "gJx4Ze-j348",
+      "title": "Rusty to running: Chevy Stovebolt 6 engine rebuild time lapse",
+      "channel": "Hagerty",
+      "category": "Restoration",
+      "performance": "52.5M public views"
+    },
+    {
+      "id": "hRMAQj0yA44",
+      "title": "Part 1: Greatest barn find collection known to man - Every Make & Model",
+      "channel": "Hagerty",
+      "category": "Barn Finds",
+      "performance": "9.6M public views"
+    },
+    {
+      "id": "yg3yHYQi02I",
+      "title": "BMW M8 v Audi R8 v AMG GT 4dr v 911 vs Tesla Model X: DRAG RACE",
+      "channel": "carwow",
+      "category": "Drag Races",
+      "performance": "11.4M public views"
+    },
+    {
+      "id": "OM8l6fuzg_c",
+      "title": "How To Modify Your Car | The Ultimate Beginners Guide",
+      "channel": "Mighty Car Mods",
+      "category": "Modifications",
+      "performance": "6.5M public views"
+    },
+    {
+      "id": "ZV3nxc3lDuU",
+      "title": "Grocery Store Full of Undiscovered Priceless All Original Cars | Barn Find Hunter",
+      "channel": "Hagerty",
+      "category": "Barn Finds",
+      "performance": "2.5M public views"
+    }
+  ]
+}
