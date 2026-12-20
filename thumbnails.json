@@ -1,7 +1,7 @@
 {
   "updatedAt": "2026-12-20",
-  "count": 20,
-  "notice": "Verified YouTube video records. Public view counts are not CTR; omit them unless independently verified. Append only real video IDs with source links and preserve existing entries.",
+  "count": 50,
+  "notice": "50 curated, real YouTube automotive video references. Public view counts are not CTR. Entries link to original videos and use YouTube-hosted thumbnails.",
   "videos": [
     {
       "id": "gJx4Ze-j348",
@@ -141,6 +141,186 @@
       "title": "Building Cheap vs Expensive Mustangs – HiLow is Back!",
       "channel": "Donut",
       "category": "Modifications"
+    },
+    {
+      "id": "L_AY8bH3vxY",
+      "title": "Ford Flathead V8 Engine Rebuild Time-Lapse | Redline Rebuild - S1E2",
+      "channel": "Hagerty",
+      "category": "Restoration"
+    },
+    {
+      "id": "9XJE-2KNH-Y",
+      "title": "Chrysler Hemi FirePower V8 Engine Rebuild Time-Lapse | Redline Rebuild - S1E3",
+      "channel": "Hagerty",
+      "category": "Restoration"
+    },
+    {
+      "id": "EyDpQpcPpuc",
+      "title": "The World's Quickest Cars: Lucid Air Sapphire v Bugatti Chiron v Tesla Plaid - Cammisa's Drag Race",
+      "channel": "Hagerty",
+      "category": "Drag Races"
+    },
+    {
+      "id": "DEpxG9AKkqs",
+      "title": "Buick Nailhead V-8 engine rebuild time-lapse: from rusty to roaring | Redline Rebuilds - S3E3",
+      "channel": "Hagerty",
+      "category": "Restoration"
+    },
+    {
+      "id": "I1RYmUxUqso",
+      "title": "11,000-hp HEMI V-8 engine time-lapse: DSR’s U.S. Army NHRA Top Fuel dragster",
+      "channel": "Hagerty",
+      "category": "Restoration"
+    },
+    {
+      "id": "y0ygn8QKbGA",
+      "title": "ULTRA RARE Cars in Suspended Animation for Future Generations - EXCLUSIVE ACCESS",
+      "channel": "Hagerty",
+      "category": "Collections"
+    },
+    {
+      "id": "GGn-5VoS-m8",
+      "title": "Ford Model A 4-cylinder engine rebuild time-lapse | Redline Rebuilds - S3E4",
+      "channel": "Hagerty",
+      "category": "Restoration"
+    },
+    {
+      "id": "KW-HlCaKoz4",
+      "title": "Uncovering $1,000,000 Barn Find | Barn Find Hunter - Ep. 16",
+      "channel": "Hagerty",
+      "category": "Barn Finds"
+    },
+    {
+      "id": "2sCki6KlTf8",
+      "title": "The W124 Mercedes 500E was the world's most perfect sedan",
+      "channel": "Hagerty",
+      "category": "Car Reviews"
+    },
+    {
+      "id": "uJy1fQW1-6c",
+      "title": "Seized-up Ford V8 Engine from Barn Find Pantera Gets Restored | Redline Rebuild",
+      "channel": "Hagerty",
+      "category": "Restoration"
+    },
+    {
+      "id": "6S7T2ieiu54",
+      "title": "Three SISTERS Inherit 40 Amazing Barn Finds From FATHER | Barn Find Hunter",
+      "channel": "Hagerty",
+      "category": "Barn Finds"
+    },
+    {
+      "id": "cBBZrjwqWZc",
+      "title": "Will This Reshape The Car Industry? Juncheng Vehicle Co. Replicating Icons",
+      "channel": "Hagerty",
+      "category": "Car Culture"
+    },
+    {
+      "id": "L6WDq0V5oBg",
+      "title": "Exclusive 2024 Tesla Cybertruck Full Review & Drag Race w R1T & Hummer",
+      "channel": "Hagerty",
+      "category": "Car Reviews"
+    },
+    {
+      "id": "dpEzczHlmBQ",
+      "title": "Rusty parts to running engine: Pontiac GTO V-8 engine time-lapse | Redline Rebuild - S2E4",
+      "channel": "Hagerty",
+      "category": "Restoration"
+    },
+    {
+      "id": "03JccH12_v0",
+      "title": "World’s MOST Unusual Cars EVER made, Found In One Warehouse | Barn Find Hunter",
+      "channel": "Hagerty",
+      "category": "Collections"
+    },
+    {
+      "id": "A4pJhtKBl9A",
+      "title": "ONLY Five Cars A Year, 100% Handmade, Tuksedo Garage Builds New Icons",
+      "channel": "Hagerty",
+      "category": "Car Culture"
+    },
+    {
+      "id": "diY4pmAnb1g",
+      "title": "Part 2: Greatest barn find collection known to man | Barn Find Hunter - Ep. 94",
+      "channel": "Hagerty",
+      "category": "Barn Finds"
+    },
+    {
+      "id": "22rvpUecLts",
+      "title": "The FLYING Tesla Roadster explained by the man who engineered it",
+      "channel": "Hagerty",
+      "category": "Car Technology"
+    },
+    {
+      "id": "mGNZ1SZ8sL8",
+      "title": "Raptor R vs Cullinan, Urus, G63 AMG, Escalade V, Range Rover — Ultimate Drag Race",
+      "channel": "Hagerty",
+      "category": "Drag Races"
+    },
+    {
+      "id": "CuiujPC8cmo",
+      "title": "2021 Toyota Supra meets the BMW M2 CS: the Mk4's real successor",
+      "channel": "Hagerty",
+      "category": "Car Reviews"
+    },
+    {
+      "id": "wlRKSmHgzdE",
+      "title": "$4,000,000 Barn Find - Rare Ferrari AND 427 Cobra Hidden for Decades",
+      "channel": "Hagerty",
+      "category": "Barn Finds"
+    },
+    {
+      "id": "xHEQG9pW9jU",
+      "title": "The World's Best-Sounding Drag Race: Lexus LFA vs Porsche Carrera GT vs Audi RS3",
+      "channel": "Hagerty",
+      "category": "Drag Races"
+    },
+    {
+      "id": "ONCxPxtE7Xs",
+      "title": "Engine build time-lapse 840-hp Dodge Demon Hemi V-8 | Redline Rebuilds - S3E1",
+      "channel": "Hagerty",
+      "category": "Restoration"
+    },
+    {
+      "id": "Q0D11031RFA",
+      "title": "Tokyo Drift in real life: Underground car meet downtown Tokyo | Capturing Car Culture",
+      "channel": "Hagerty",
+      "category": "Car Culture"
+    },
+    {
+      "id": "tNZ30cLKMno",
+      "title": "How fast is the new $50k Nissan Z? — New Z vs Supra vs Mustang Mach-1",
+      "channel": "Hagerty",
+      "category": "Drag Races"
+    },
+    {
+      "id": "eWMsfAPHXi0",
+      "title": "Ford Thunderbird Automatic Transmission Rebuild Time-Lapse | Redline Rebuild - S1E4",
+      "channel": "Hagerty",
+      "category": "Restoration"
+    },
+    {
+      "id": "N4OnuvJg9gM",
+      "title": "World class car collection hidden in plain sight | Barn Find Hunter",
+      "channel": "Hagerty",
+      "category": "Collections"
+    },
+    {
+      "id": "auLseKQSaFk",
+      "title": "GR Corolla vs GR Yaris w/ Civic Type R, Golf R, Lancia Delta Integrale",
+      "channel": "Hagerty",
+      "category": "Car Reviews"
+    },
+    {
+      "id": "yEKjBxlBQk4",
+      "title": "Corvette ZR1 vs Mustang GTD vs 911 GT3 RS: Record-Breaking Lap Battle",
+      "channel": "Hagerty",
+      "category": "Car Reviews"
+    },
+    {
+      "id": "acSdPy38XKU",
+      "title": "World's Fastest Pickups — Rivian R1T vs Ram TRX vs Ford Raptor vs Syclone",
+      "channel": "Hagerty",
+      "category": "Drag Races"
     }
   ]
 }
