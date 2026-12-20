@@ -60,7 +60,7 @@ $("#grid").addEventListener("click",e=>{
 });
 document.querySelectorAll("[data-close]").forEach(b=>b.addEventListener("click",closePreview));
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("#modal").hidden)closePreview();});
-fetch("./thumbnails.json").then(r=>{if(!r.ok)throw new Error("Dataset not found");return r.json();}).then(d=>{
+fetch("./thumbnails.json?v=20261220-verify2",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error("Dataset not found");return r.json();}).then(d=>{
   videos=Array.isArray(d.videos)?d.videos:[];
   drawFilters(); render();
 }).catch(()=>{
