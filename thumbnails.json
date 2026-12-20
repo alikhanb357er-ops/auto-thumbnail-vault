@@ -1,7 +1,7 @@
 {
   "updatedAt": "2026-12-20",
-  "count": 5,
-  "notice": "Starter collection of real automotive YouTube references. Public views are not click-through rates. Append verified video IDs to expand; preserve existing entries.",
+  "count": 14,
+  "notice": "Verified YouTube source records; public view counts are snapshots and are not CTR. Append verified video IDs; preserve existing entries.",
   "videos": [
     {
       "id": "gJx4Ze-j348",
@@ -37,6 +37,69 @@
       "channel": "Hagerty",
       "category": "Barn Finds",
       "performance": "2.5M public views"
+    },
+    {
+      "id": "VtYL5O2ZeVA",
+      "title": "Abandoned Supercar: MK4 Supra Turbo | First Wash in 15 Years! | Car Detailing Restoration",
+      "channel": "WD Detailing",
+      "category": "Detailing",
+      "performance": "4.4M public views"
+    },
+    {
+      "id": "1qE7oa3f-VA",
+      "title": "New Urus SE v Purosangue v Cayenne Turbo v RSQ8 Perf: DRAG RACE",
+      "channel": "carwow",
+      "category": "Drag Races",
+      "performance": "3.4M public views"
+    },
+    {
+      "id": "94ijZ68-hf8",
+      "title": "Restoration Time-Lapse: MOPAR 440 V-8 Engine & Vintage Ford Race Car | Redline Rebuild",
+      "channel": "Hagerty",
+      "category": "Restoration",
+      "performance": "1.5M public views"
+    },
+    {
+      "id": "mLUTB5TwM4o",
+      "title": "Bugatti Chiron v F1 Car: DRAG RACE",
+      "channel": "carwow",
+      "category": "Drag Races",
+      "performance": "28.7M public views"
+    },
+    {
+      "id": "sxCr-vJ1Uhc",
+      "title": "OUR NEW PROJECT CAR!",
+      "channel": "Mighty Car Mods",
+      "category": "Project Cars",
+      "performance": "685K public views"
+    },
+    {
+      "id": "i5MTfCZp4zc",
+      "title": "Supercharging a rusty vintage Mopar Slant Six: engine restoration time-lapse | Redline Rebuild",
+      "channel": "Hagerty",
+      "category": "Restoration",
+      "performance": "759K public views"
+    },
+    {
+      "id": "6S7T2ieiu54",
+      "title": "Three SISTERS Inherit 40 Amazing Barn Finds From FATHER | Barn Find Hunter",
+      "channel": "Hagerty",
+      "category": "Barn Finds",
+      "performance": "6.2M public views"
+    },
+    {
+      "id": "ocN3oOYoagM",
+      "title": "First Wash In 30 Years: ABANDONED Barn Find Buick Skylark Disaster Detail!",
+      "channel": "WD Detailing",
+      "category": "Detailing",
+      "performance": "4.5M public views"
+    },
+    {
+      "id": "qnBNGP3fg9g",
+      "title": "I Bought an Abandoned 80s Supercar - First Wash in 30 Years!",
+      "channel": "Hudson Auto Films",
+      "category": "Barn Finds",
+      "performance": "624K public views"
     }
   ]
 }
